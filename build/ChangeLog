@@ -1,5 +1,6 @@
 HEAD 2.13 (nightly)
 
+  * BUG: 0206 Icons wurden unter Linux bei erhöhter DPI-Einstellung des Desktops (Xft.dpi bzw. Textskalierung) nicht wie die Schrift vergrößert
   * BUG: 0205 Icons in der Symbolleiste wurden bei Größe "Mittel" und "Groß" aus der 16px-Fassung hochskaliert und waren unscharf
   * NEW: 0204 Unterstützung für die Sortierung nach mehreren Spalten (https://github.com/willuhn/jameica/pull/66)
   * CHG: 0203 Neue Datasource-Version 2.14 https://github.com/willuhn/datasource/releases/tag/2.14
